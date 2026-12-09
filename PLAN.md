@@ -5,8 +5,10 @@ mythology RTS games, with the project's own art, presentation and text.
 Multiplayer is excluded by project decision. The original soundtrack is excluded
 unless a written license is obtained (see README).
 
-`[x]` implemented and play-tested in the current build, `[~]` implemented with a
-documented simplification, `[ ]` still to do.
+`[x]` implemented in code, `[~]` implemented with a documented simplification,
+`[ ]` still to do. Nothing here has been run: no Godot editor or macOS export
+toolchain is available in the environment this was written in, so every row still
+needs a play-test pass on a Mac before it can be called verified.
 
 ## Systems checklist
 

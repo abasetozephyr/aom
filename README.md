@@ -63,6 +63,9 @@ macOS export template is installed in Godot.
 
 ## Known limits
 
+- Not yet run: the project was written without a Godot editor or macOS build
+  toolchain available, so it still needs a first launch on a Mac. Expect to fix
+  small script errors on that first run.
 - No audio: the project ships no music or sound files. The original soundtrack is
   not usable without a written license from its rights holders.
 - Campaign videos are text cards. No video footage is included.
