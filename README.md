@@ -76,6 +76,8 @@ macOS export template is installed in Godot.
 ## Layout
 
 ```
+docs/PLAN-FULL.md         Full project plan and parity inventory
+PLAN.md                   Tracking checklist and parity matrix
 scenes/main.tscn          Entry scene
 scripts/main.gd           Match controller: players, commands, combat, ages, AI, save
 scripts/game_data.gd      Data tables: cultures, gods, powers, units, buildings, techs

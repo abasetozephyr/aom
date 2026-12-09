@@ -1,5 +1,9 @@
 # AOM — Parity Matrix & Implementation Plan
 
+The full project plan, as written before implementation, is in
+[docs/PLAN-FULL.md](docs/PLAN-FULL.md): scope, parity inventory, phases,
+verification and exclusions. This file is the tracking checklist it produces.
+
 An original single-player RTS for macOS (Godot 4) in the spirit of the classic
 mythology RTS games, with the project's own art, presentation and text.
 Multiplayer is excluded by project decision. The original soundtrack is excluded
